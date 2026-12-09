@@ -514,3 +514,96 @@ footer .footer-small {
 footer .footer-small a {
   text-decoration: none;
 }
+
+/* Insurance trust system: shared by the static fragments and booking panels. */
+body { padding-top: 117px; }
+main.section { padding-top: 2.5rem; }
+main.homepage { padding-top: 0; }
+[id] { scroll-margin-top: 132px; }
+
+.insurance-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: 100%;
+  padding: 0.65rem 0.9rem;
+  margin: 0.35rem 0 1rem;
+  border: 1px solid var(--whimsy-accent);
+  border-radius: 16px;
+  background: #18102a;
+  color: var(--whimsy-accent-soft);
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.insurance-badge img, .insurance-fire img { flex: 0 0 auto; }
+.insurance-badge:hover { background: #26133f; color: #fff; }
+.insurance-badge-detail { font-weight: 450; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--whimsy-accent-strong);
+  outline-offset: 4px;
+}
+.insurance-cta, .insurance-inline, .insurance-fire {
+  color: var(--whimsy-accent-soft);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 1rem 0 0;
+  max-width: 44rem;
+}
+.insurance-cta a, .insurance-inline a, .insurance-fire a { text-decoration: underline; text-underline-offset: 3px; }
+.insurance-fire {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border-left: 2px solid var(--whimsy-accent-strong);
+  padding-left: 0.75rem;
+  margin: 0.75rem 0 1rem;
+}
+.insurance-inline { margin: 0 0 1rem; }
+.insurance-panel { margin-top: 1.5rem; }
+.insurance-panel .insurance-badge { margin-bottom: 0.25rem; }
+.insurance-panel .about-card-heading { font-size: 1.45rem; line-height: 1.3; }
+.insurance-limits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+.insurance-limits div { border-top: 1px solid var(--whimsy-border); padding-top: 0.85rem; }
+.insurance-limits dt { font-size: 0.9rem; font-weight: 450; color: var(--whimsy-muted); }
+.insurance-limits dd { font-size: clamp(1.3rem, 2.3vw, 1.8rem); font-weight: 700; margin: 0.2rem 0 0; }
+.insurance-terms { color: var(--whimsy-muted); font-size: 0.9rem; }
+.insurance-request { line-height: 1.5; }
+.insurance-request .form-check-input { cursor: pointer; }
+.insurance-request label { cursor: pointer; }
+.footer-insurance { max-width: 44rem; margin: 0 auto 1.5rem; }
+.footer-insurance .insurance-badge { margin: 0 0 0.6rem; }
+.footer-insurance p { margin: 0.3rem 0; }
+.footer-insurance a { color: var(--whimsy-accent-soft); }
+footer .footer-small { font-size: 0.875rem; opacity: 1; }
+
+/* Keep the existing fire portrait; give the title and booking action more room. */
+.homepage .hero-bg::before {
+  background: linear-gradient(90deg, rgba(5,2,10,.9), rgba(5,2,10,.75) 45%, rgba(5,2,10,.16));
+}
+.homepage .hero-title { color: var(--whimsy-accent) !important; font-size: clamp(2.3rem, 4vw, 3.4rem); line-height: 1.1; }
+.hero-lede { color: var(--whimsy-text); font-size: clamp(1.25rem, 2vw, 1.65rem); line-height: 1.4; margin: 0.8rem 0 1rem; font-weight: 600; }
+.homepage .hero-subtitle { line-height: 1.65; }
+.homepage .hero-bg { padding-bottom: 3rem; }
+.homepage .hero-bg .insurance-cta { padding: 0.75rem 0.9rem; background: rgba(5,2,10,.8); border-radius: 12px; }
+.homepage > .section + .section { margin-top: 2.5rem; }
+.btn-whimsy-primary, .btn-whimsy-outline { min-height: 44px; }
+.card-whimsy { overflow-wrap: anywhere; }
+#thankYouMessage { color: #163e22; }
+
+@media (max-width: 767.98px) {
+  .navbar-brand img { height: 72px; }
+  body { padding-top: 99px; }
+  main.section { padding-top: 1.5rem; }
+  main.homepage { padding-top: 0; }
+  [id] { scroll-margin-top: 114px; }
+  .homepage .hero-bg::before { background: rgba(5,2,10,.8); }
+  .insurance-badge-detail { display: block; }
+  .insurance-badge { font-size: 0.875rem; }
+  .insurance-limits { gap: 0.65rem; }
+  .hero-about .insurance-badge { align-self: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
