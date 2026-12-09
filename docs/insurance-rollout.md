@@ -9,7 +9,7 @@ The business owner supplied $1,000,000 per occurrence / $2,000,000 aggregate lim
 ## Implementation
 
 - Homepage shield/check badge, clearer title hierarchy and stronger contrast over the existing fire portrait.
-- Full-width performance backgrounds on Home and Services use Whimsy?s Cyberpunk Flow Dragon and Christmas Circus Showcase. Each visible section plays muted and loops behind its text. The pause button stops motion. Reduced-motion preferences and unavailable embeds use existing local photographs. The full gallery still offers ordinary video players.
+- Full-width performance backgrounds on Home and Services use Whimsy clips Cyberpunk Flow Dragon and Christmas Circus Showcase. Each visible section plays muted and loops behind its text. The pause button stops motion. Reduced-motion preferences and unavailable embeds use existing local photographs. The full gallery still offers ordinary video players.
 - Booking confidence copy near CTAs, contextual fire-insurance notes and insurance messaging in every footer.
 - Contact coverage panel, optional COI request checkbox, associated form labels and accessible status/error announcements. The existing form endpoint, field names, validation and submission JavaScript are preserved.
 - Two insurance/COI questions added to the existing Services FAQ and its JSON-LD. Existing business entities gain an insurance description using standard `description` properties; no insurance certification or blanket coverage guarantee is invented.

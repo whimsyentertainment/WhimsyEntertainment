@@ -592,9 +592,6 @@ footer .footer-small { font-size: 0.875rem; opacity: 1; }
 .card-whimsy { overflow-wrap: anywhere; }
 #thankYouMessage { color: #163e22; }
 
-/* Performance stories: the introduction comes first, then a generous video. */
-
-
 @media (max-width: 767.98px) {
   .navbar-brand img { height: 72px; }
   body { padding-top: 99px; }
@@ -624,8 +621,10 @@ footer .footer-small { font-size: 0.875rem; opacity: 1; }
 .motion-scene.is-playing .motion-layer { opacity: 1; }
 .motion-layer iframe {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  width: max(100cqw, 177.78cqh); height: max(100cqh, 56.25cqw); border: 0;
+  width: max(100cqw, var(--clip-width, 177.78cqh)); height: max(100cqh, var(--clip-height, 56.25cqw)); border: 0;
 }
+/* The holiday performance was filmed at 640 by 302. */
+.motion-scene[data-clip="g04Ov15ZFVs"] { --clip-width: 211.93cqh; --clip-height: 47.1875cqw; }
 .motion-scene::before, .homepage .motion-hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(90deg, rgba(16,4,28,.92), rgba(25,5,39,.78) 34%, rgba(25,5,39,.22) 67%, transparent), linear-gradient(0deg,rgba(8,3,16,.45), transparent 45%);
