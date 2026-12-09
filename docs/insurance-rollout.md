@@ -9,7 +9,6 @@ The business owner supplied $1,000,000 per occurrence / $2,000,000 aggregate lim
 ## Implementation
 
 - Homepage shield/check badge, clearer title hierarchy and stronger contrast over the existing fire portrait.
-- Full-width performance backgrounds on Home and Services use Whimsy clips Cyberpunk Flow Dragon and Christmas Circus Showcase. Each visible section plays muted and loops behind its text. The pause button stops motion. Reduced-motion preferences and unavailable embeds use existing local photographs. The full gallery still offers ordinary video players.
 - Booking confidence copy near CTAs, contextual fire-insurance notes and insurance messaging in every footer.
 - Contact coverage panel, optional COI request checkbox, associated form labels and accessible status/error announcements. The existing form endpoint, field names, validation and submission JavaScript are preserved.
 - Two insurance/COI questions added to the existing Services FAQ and its JSON-LD. Existing business entities gain an insurance description using standard `description` properties; no insurance certification or blanket coverage guarantee is invented.
@@ -33,7 +32,7 @@ Fragments are materialized in the HTML for immediate display and indexing; visit
 
 Static checks cover all 15 pages, local links and anchor targets, JSON-LD syntax, one H1 per page, unique IDs, form label associations and preservation of original media and executable scripts. Browser checks cover each page at 320, 390, 768 and 1440 CSS pixels, with no horizontal overflow or broken loaded images. Mobile navigation and the coverage, FAQ and booking shortcuts were exercised.
 
-The existing contact handler was tested against a local mock for required-field validation, success, error recovery and transmission of the COI checkbox. No test inquiry was sent to Web3Forms or the business. This does not verify live email delivery. Before-and-after screenshots and the interactive comparison gallery are supplied separately with the review handoff. Automatic PDF delivery is not active: the owner chose private hosting and sending from whimsyentertainment1@gmail.com, but the approved PDF and that account's access are still required. A separate Gmail/Drive automation draft is supplied in the handoff; the site does not promise immediate automated delivery.
+The existing contact handler was tested against a local mock for required-field validation, success, error recovery and transmission of the COI checkbox. No test inquiry was sent to Web3Forms or the business. This does not verify live email delivery. Before-and-after screenshots and the interactive comparison gallery are supplied separately with the review handoff.
 
 ## Publication and profiles
 

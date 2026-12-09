@@ -49,8 +49,7 @@ def main():
         baseline=subprocess.check_output(['git','show',f'c93fc4fd2600b2707861299d25386201e8a13061:{name}'],cwd=ROOT).decode('utf-8')
         old=Page(baseline)
         require(all(m in p.media for m in old.media),f'{name}: original media removed')
-        remaining=iter(p.media)
-        require(all(any(current==original for current in remaining) for original in old.media),f'{name}: original media changed or reordered')
+        require([m for m in p.media if m[1]!='img/insurance-shield.svg']==old.media,f'{name}: original media changed or reordered')
         scripts=lambda s:re.findall(r'<script>(.*?)</script>',s,re.S)
         require(scripts(text)==scripts(baseline),f'{name}: executable scripts changed')
         if name=='contact.html':
