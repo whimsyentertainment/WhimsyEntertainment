@@ -516,7 +516,7 @@ footer .footer-small a {
 }
 
 /* Insurance trust system: shared by the static fragments and booking panels. */
-body { padding-top: 117px; height: auto; min-height: 100%; background-repeat: no-repeat; }
+body { padding-top: 117px; height: auto; min-height: 100%; background-repeat: no-repeat; background-attachment: fixed; }
 main.section { padding-top: 2.5rem; }
 main.homepage { padding-top: 0; }
 [id] { scroll-margin-top: 132px; }
