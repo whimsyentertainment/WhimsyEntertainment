@@ -204,16 +204,14 @@
         </div>
       </div>
 
-      <section class="section performance-stories" aria-labelledby="services-watch-heading">
-        <div class="section-narrow">
-          <div class="section-title">From the stage</div>
-          <h2 class="section-heading" id="services-watch-heading">See a little of the magic.</h2>
-          <p class="section-desc">Take a look at Whimsy in action. From the first hello to the final flourish, the performance is shaped around your audience, space and celebration.</p>
-          <figure class="performance-video">
-            <iframe src="https://www.youtube-nocookie.com/embed/li6hcPi_ki4" title="Cyberpunk Flow Dragon by Whimsy Entertainment" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            <figcaption>Cyberpunk Flow Dragon · LED flow arts <a href="https://www.youtube.com/watch?v=li6hcPi_ki4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></figcaption>
-          </figure>
+      <section class="motion-scene stage-scene" data-clip="li6hcPi_ki4" style="--poster: url('../img/gallery-04.jpeg')" aria-labelledby="services-watch-heading">
+        <div class="motion-layer" aria-hidden="true"><div class="motion-player"></div></div>
+        <div class="stage-content section-narrow">
+          <h2 id="services-watch-heading">LED flow arts</h2>
+          <p>In Cyberpunk Flow Dragon, colored light traces every turn of the dragon staff.</p>
+          <a class="stage-link" href="contact.html">Book LED entertainment <span aria-hidden="true">↗</span></a>
         </div>
+        <button type="button" class="motion-toggle" hidden>Pause motion</button>
       </section>
 
       <section class="section" style="padding-top:1rem;">
@@ -287,5 +285,6 @@
 </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
+  <script src="js/background-motion.js" defer></script>
+</body>
 </html>
