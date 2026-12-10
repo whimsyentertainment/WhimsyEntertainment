@@ -555,11 +555,12 @@ main.homepage { padding-top: 0; }
 .hero-topline .section-title { max-width: 44rem; margin: 0; }
 .hero-topline .insurance-badge { margin: 0; }
 .hero-topline .insurance-badge-detail { display: block; }
+.hero-topline .insurance-badge-divider { display: none; }
 @media (max-width: 575.98px) {
-  .hero-topline { grid-template-columns: minmax(0, 1fr) minmax(0, 44%); gap: 0.65rem; }
+  .hero-topline { grid-template-columns: 1fr; gap: 0.65rem; }
   .hero-topline .section-title { font-size: 0.76rem; letter-spacing: 0.09em; }
-  .hero-topline .insurance-badge { padding: 0.5rem; gap: 0.35rem; font-size: 0.78rem; }
-  .hero-topline .insurance-badge img { width: 18px; height: auto; }
+  .hero-topline .insurance-badge { justify-self: start; padding: 0.45rem 0.7rem; gap: 0.55rem; }
+  .hero-topline .insurance-badge img { width: 22px; height: auto; }
 }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
   outline: 3px solid var(--whimsy-accent-strong);
@@ -601,7 +602,7 @@ footer .footer-small { font-size: 0.875rem; opacity: 1; }
 
 .hero-lede { color: var(--whimsy-text); font-size: clamp(1.25rem, 2vw, 1.65rem); line-height: 1.4; margin: 0.8rem 0 1rem; font-weight: 600; }
 .homepage .hero-subtitle { line-height: 1.65; }
-.homepage .hero-bg { padding-bottom: 3rem; }
+.homepage .hero-bg { padding: 40px 0 3rem; }
 .homepage .hero-bg .insurance-cta { padding: 0.75rem 0.9rem; background: rgba(5,2,10,.8); border-radius: 12px; }
 .homepage > .section + .section { margin-top: 2.5rem; }
 .btn-whimsy-primary, .btn-whimsy-outline { min-height: 44px; }
@@ -621,4 +622,22 @@ footer .footer-small { font-size: 0.875rem; opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
+
+@media (max-width: 575.98px) {
+  .homepage .hero-bg {
+    padding-top: 0;
+    background: var(--whimsy-bg);
+  }
+  .homepage .hero-bg::before {
+    position: static;
+    display: block;
+    height: clamp(140px, 44vw, 220px);
+    margin-bottom: 1rem;
+    background: url("../img/gallery-04.jpeg") center 41% / cover no-repeat;
+  }
+  .homepage .hero-content > div { display: flex; flex-direction: column; }
+  .homepage .hero-booking { margin: 0.25rem 0 1rem !important; gap: 0.6rem !important; }
+  .homepage .hero-booking .btn { padding-inline: 1rem; }
+  .homepage .hero-subtitle, .homepage .insurance-cta, .homepage .hero-content .mt-3 { order: 1; }
 }
