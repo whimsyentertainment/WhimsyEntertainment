@@ -514,3 +514,86 @@ footer .footer-small {
 footer .footer-small a {
   text-decoration: none;
 }
+
+/* Insurance badge, coverage panels, and linked booking information. */
+#insurance, #whimsyForm, #faq { scroll-margin-top: 132px; }
+.insurance-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: 100%;
+  padding: 0.65rem 0.9rem;
+  margin: 0.35rem 0 1rem;
+  border: 1px solid var(--whimsy-accent);
+  border-radius: 16px;
+  background: #18102a;
+  color: var(--whimsy-accent-soft);
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.insurance-badge img, .insurance-fire img { flex: 0 0 auto; }
+.insurance-badge:hover { background: #26133f; color: #fff; }
+.insurance-badge-detail { font-weight: 450; }
+.hero-topline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(1rem, 4vw, 3rem);
+  align-items: start;
+  margin-bottom: 1.25rem;
+}
+.hero-topline .section-title { max-width: 44rem; margin: 0; }
+.hero-topline .insurance-badge { margin: 0; }
+.hero-topline .insurance-badge-detail { display: block; }
+.hero-topline .insurance-badge-divider { display: none; }
+@media (max-width: 575.98px) {
+  .hero-topline { grid-template-columns: 1fr; gap: 0.65rem; }
+  .hero-topline .section-title { font-size: 0.76rem; letter-spacing: 0.09em; }
+  .hero-topline .insurance-badge { justify-self: start; padding: 0.45rem 0.7rem; gap: 0.55rem; }
+  .hero-topline .insurance-badge img { width: 22px; height: auto; }
+}
+.insurance-badge:focus-visible, .insurance-panel a:focus-visible, .insurance-request input:focus-visible {
+  outline: 3px solid var(--whimsy-accent-strong);
+  outline-offset: 4px;
+}
+.insurance-cta, .insurance-inline, .insurance-fire {
+  color: var(--whimsy-accent-soft);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 1rem 0 0;
+  max-width: 44rem;
+}
+.insurance-cta a, .insurance-inline a, .insurance-fire a { text-decoration: underline; text-underline-offset: 3px; }
+.insurance-fire {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border-left: 2px solid var(--whimsy-accent-strong);
+  padding-left: 0.75rem;
+  margin: 0.75rem 0 1rem;
+}
+.insurance-inline { margin: 0 0 1rem; }
+.insurance-panel { margin-top: 1.5rem; }
+.insurance-panel .insurance-badge { margin-bottom: 0.25rem; }
+.insurance-panel .about-card-heading { font-size: 1.45rem; line-height: 1.3; }
+.insurance-limits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+.insurance-limits div { border-top: 1px solid var(--whimsy-border); padding-top: 0.85rem; }
+.insurance-limits dt { font-size: 0.9rem; font-weight: 450; color: var(--whimsy-muted); }
+.insurance-limits dd { font-size: clamp(1.3rem, 2.3vw, 1.8rem); font-weight: 700; margin: 0.2rem 0 0; }
+.insurance-terms { color: var(--whimsy-muted); font-size: 0.9rem; }
+.insurance-request { line-height: 1.5; }
+.insurance-request .form-check-input { cursor: pointer; }
+.insurance-request label { cursor: pointer; }
+.footer-insurance { max-width: 44rem; margin: 0 auto 1.5rem; }
+.footer-insurance .insurance-badge { margin: 0 0 0.6rem; }
+.footer-insurance p { margin: 0.3rem 0; }
+.footer-insurance a { color: var(--whimsy-accent-soft); }
+
+.hero-bg .insurance-cta { padding: .75rem .9rem; background: rgba(5,2,10,.8); border-radius: 12px; }
+@media (max-width: 767.98px) {
+  .insurance-badge-detail { display: block; }
+  .insurance-badge { font-size: .875rem; }
+  .insurance-limits { gap: .65rem; }
+  .hero-about .insurance-badge { align-self: flex-start; }
+}
