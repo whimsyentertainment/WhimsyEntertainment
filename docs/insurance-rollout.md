@@ -8,7 +8,7 @@ The business owner supplied $1,000,000 per occurrence / $2,000,000 aggregate lim
 
 ## Implementation
 
-- Homepage shield/check badge and logo-purple business name, using the original heading typography and fire portrait overlay.
+- Homepage shield/check badge beside the service area, stacked on small screens. The original site heading, portrait and booking layout are retained.
 - Booking confidence copy near CTAs, contextual fire-insurance notes and insurance messaging in every footer.
 - Contact coverage panel, optional COI request checkbox, associated form labels and accessible status/error announcements. The existing form endpoint, field names, validation and submission JavaScript are preserved.
 - Two insurance/COI questions added to the existing Services FAQ and its JSON-LD. Existing business entities gain an insurance description using standard `description` properties; no insurance certification or blanket coverage guarantee is invented.
@@ -36,7 +36,7 @@ The existing contact handler was tested against a local mock for required-field 
 
 ## Publication and profiles
 
-This branch is for pull-request review. Merging into the GitHub Pages source branch may publish the changes; do not merge until the owner has reviewed the website and coverage wording.
+GitHub Pages serves the main branch. The optional design studies are maintained separately from the published insurance changes.
 
 No Whimsy business-profile management connection was available, so no external profiles were edited. Ready-to-paste descriptions and announcements are supplied separately for Google Business Profile, Facebook, Instagram, Yelp, GigSalad, The Bash and Nextdoor. Website-linked profiles are Facebook and Instagram. GigSalad and Nextdoor were independently located. Exact Google, Yelp and The Bash profile URLs require owner confirmation.
 
